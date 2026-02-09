@@ -1,0 +1,181 @@
+Harry Potter,Gryffindor
+Hermione Granger,Gryffindor
+Ron Weasley,Gryffindor
+Draco Malfoy,Slytherin
+Neville Longbottom,Gryffindor
+Luna Lovegood,Ravenclaw
+Ginny Weasley,Gryffindor
+Pansy Parkinson,Slytherin
+Seamus Finnigan,Gryffindor
+Dean Thomas,Gryffindor
+Cho Chang,Ravenclaw
+Cedric Diggory,Hufflepuff
+Padma Patil,Ravenclaw
+Parvati Patil,Gryffindor
+Fred Weasley,Gryffindor
+George Weasley,Gryffindor
+Lavender Brown,Gryffindor
+Zacharias Smith,Hufflepuff
+Marcus Flint,Slytherin
+Blaise Zabini,Slytherin
+Millicent Bulstrode,Slytherin
+Theodore Nott,Slytherin
+Vincent Crabbe,Slytherin
+Gregory Goyle,Slytherin
+Susan Bones,Hufflepuff
+Justin Finch-Fletchley,Hufflepuff
+Anthony Goldstein,Ravenclaw
+Michael Corner,Ravenclaw
+Roger Davies,Ravenclaw
+Katie Bell,Gryffindor
+Angelina Johnson,Gryffindor
+Alicia Spinnet,Gryffindor
+Lee Jordan,Gryffindor
+Colin Creevey,Gryffindor
+Dennis Creevey,Gryffindor
+Marietta Edgecombe,Ravenclaw
+Penelope Clearwater,Ravenclaw
+Percy Weasley,Gryffindor
+Oliver Wood,Gryffindor
+Cormac McLaggen,Gryffindor
+Romilda Vane,Gryffindor
+Eloise Midgen,Hufflepuff
+Hannah Abbott,Hufflepuff
+Terry Boot,Ravenclaw
+Ernie Macmillan,Hufflepuff
+Tracey Davis,Slytherin
+Daphne Greengrass,Slytherin
+Astoria Greengrass,Slytherin
+Adrian Pucey,Slytherin
+Terence Higgs,Slytherin
+Sally-Anne Perks,Gryffindor
+Emma Dobbs,Hufflepuff
+Orla Quirke,Ravenclaw
+Euan Abercrombie,Gryffindor
+Natalie McDonald,Gryffindor
+Laura Madley,Hufflepuff
+Rose Zeller,Hufflepuff
+Eddie Carmichael,Ravenclaw
+Stewart Ackerley,Ravenclaw
+Zhou Li,Ravenclaw
+Tamsin Applebee,Gryffindor
+Heidi Macavoy,Gryffindor
+Melinda Bobbin,Hufflepuff
+Graham Montague,Slytherin
+Cassius Warrington,Slytherin
+Malcolm Baddock,Slytherin
+Elladora Guffy,Hufflepuff
+Barbara Hexley,Hufflepuff
+Cuthbert Binns,Gryffindor
+Wilhelmina Grubbly-Plank,Ravenclaw
+Bathilda Bagshot,Ravenclaw
+Newt Scamander,Hufflepuff
+Theseus Scamander,Hufflepuff
+Albus Dumbledore,Gryffindor
+Aberforth Dumbledore,Gryffindor
+Elphias Doge,Gryffindor
+Garrick Ollivander,Ravenclaw
+Minerva McGonagall,Gryffindor
+Pomona Sprout,Hufflepuff
+Filius Flitwick,Ravenclaw
+Horace Slughorn,Slytherin
+Severus Snape,Slytherin
+Tom Riddle,Slytherin
+Bellatrix Lestrange,Slytherin
+Lucius Malfoy,Slytherin
+Narcissa Malfoy,Slytherin
+Regulus Black,Slytherin
+Andromeda Black,Slytherin
+Sirius Black,Gryffindor
+James Potter,Gryffindor
+Lily Evans,Gryffindor
+Peter Pettigrew,Gryffindor
+Remus Lupin,Gryffindor
+Frank Longbottom,Gryffindor
+Alice Longbottom,Gryffindor
+Kingsley Shacklebolt,Gryffindor
+Nymphadora Tonks,Hufflepuff
+Rufus Scrimgeour,Gryffindor
+Amelia Bones,Hufflepuff
+Rita Skeeter,Slytherin
+Gilderoy Lockhart,Ravenclaw
+Quirinus Quirrell,Slytherin
+Charity Burbage,Gryffindor
+Aurora Sinistra,Ravenclaw
+Septima Vector,Ravenclaw
+Irma Pince,Ravenclaw
+Rolanda Hooch,Hufflepuff
+Poppy Pomfrey,Hufflepuff
+Argus Filch,Slytherin
+Mrs Norris,Hufflepuff
+Bane the Centaur,Ravenclaw
+Firenze,Hufflepuff
+Grawp,Gryffindor
+Kreacher,Slytherin
+Dobby,Gryffindor
+Winky,Hufflepuff
+Peeves,Ravenclaw
+Nearly Headless Nick,Gryffindor
+Bloody Baron,Slytherin
+The Fat Friar,Hufflepuff
+The Grey Lady,Ravenclaw
+Myrtle Warren,Ravenclaw
+Moaning Myrtle,Ravenclaw
+Nigel Wolpert,Gryffindor
+Andrew Kirke,Gryffindor
+Jack Sloper,Gryffindor
+Ritchie Coote,Gryffindor
+Jimmy Peakes,Gryffindor
+Ginerva Weasley,Gryffindor
+Harper,Slytherin
+Urquhart,Slytherin
+Vaisey,Slytherin
+Owen Cauldwell,Hufflepuff
+Cadwallader,Hufflepuff
+Summerby,Hufflepuff
+Stebbins,Hufflepuff
+Tugwood,Hufflepuff
+Bundy,Hufflepuff
+Chambers,Ravenclaw
+Bradley,Ravenclaw
+Corner,Ravenclaw
+Pucey,Slytherin
+Bletchley,Slytherin
+Derrick,Slytherin
+Bole,Slytherin
+Jugson,Slytherin
+Mulciber,Slytherin
+Rookwood,Slytherin
+Travers,Slytherin
+Yaxley,Slytherin
+Wilkes,Slytherin
+Rosier,Slytherin
+Selwyn,Slytherin
+Thorfinn Rowle,Slytherin
+Scabior,Slytherin
+Alecto Carrow,Slytherin
+Amycus Carrow,Slytherin
+Alphard Black, slytherin
+Borgin, SLYtherin
+Burke,slytheriN
+Elspeth McGillicuddy, hufflePuff
+Flora Carrow,slytherin
+Hestia Jones, GryFfindor
+Ignotus Peverell,   Gryffindor
+Ignatius Prewett, Gryffindor
+Isolt Sayre,hufflepuff
+Loxias,slytherin
+Melania Macmillan,hufflePUff
+Mopsus, SlyTherin
+Myrtle Warren, rAVENclaw
+Phoebe Abbott,hufflepuff
+Rionach Sayre, HUFFLEpuff
+Salazar Slytherin, Slytherin
+Sturgis Podmore, Gryffindor
+Thaddeus Thurkell, hufflepuff
+Tycho Dodonus, Raven claw
+Uric the Oddball, Gryffindor
+Valeria Myklebust, ravenCLAW
+Wilhelmina Tuft, hufflepuff
+Xenophilius Lovegood, ravenclaw
+Yvonne Yaxley,slytherin

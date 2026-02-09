@@ -1,0 +1,891 @@
+Gongga Shan, 7556, Asia
+Lautaro, 3607, South America
+Grand Cornier, 3962, Europe
+Sunset Peak, 4745, Asia
+Churen Himal, 7371, Asia
+Pico El Leon, 4720, South America
+Mount Etna, 3357, Europe
+Sabalan, 4811, Asia
+Anaimudi, 2695, Asia
+Piton Savanne, 704, Africa
+Farcau Peak, 1956, Europe
+Azufral, 4030, South America
+Aiguille du Goûter, 3863, Europe
+Mountain Lagrave(Montage Lagrave), 638, Africa
+Khan Tengri, 7010, Asia
+Cascade Mountain, 2998, North America
+Dent Parrachée, 3697, Europe
+Les Bans, 3669, Europe
+Großer Krottenkopf, 2656, Europe
+Mount Nyamuragira, 3058, Africa
+Parícutin, 3170, North America
+Aiguille d'Argentière, 3902, Europe
+Nevado del Tolima, 5276, South America
+Mount Walter, 4005, North America
+Corrán Tuathail, 1038, Europe
+Saltoro Kangri, 7742, Asia
+Pico do Selado, 2082, South America
+Qalorujoorneq, 676, North America
+Mount Louis, 2682, North America
+Roche Chevrière, 3281, Europe
+Banski Suhodol, 2884, Europe
+Camoghe, 2228, Europe
+Qurnat as Sawdā’, 3088, Asia
+Helvetia Tinde, 1929, North America
+Nemjung, 7140, Asia
+Copper Mountain, 2795, North America
+Passu Sar, 7476, Asia
+Pizzo Molare, 2585, Europe
+Kumara Parvata, 1712, Asia
+Les Droites, 4000, Europe
+Phu Soi Dao, 2120, Asia
+Padmanabh, 7030, Asia
+Pamri Sar, 7016, Asia
+Kékes, 1014, Europe
+K12, 7428, Asia
+Pointe de la Réchasse, 3206, Europe
+Pico das Torres, 1853, Europe
+Vaalserberg, 321, Europe
+Mount Babel, 3101, North America
+Laila Peak, 5971, Asia
+Aborrebjerg, 143, Europe
+Mount Cook, 4196, North America
+Slavyanka, 2212, Europe
+Popocatépetl, 5426, North America
+Monte Disgrazia, 3678, Europe
+Jbel Toubkal, 4167, Africa
+Jing Mountain[yue], 0.6, Asia
+Mount Asgard, 2015, North America
+Himalchuli, 7893, Asia
+Maple Mountain, 642, North America
+Curepipe Point, 686, Africa
+Altun Shan, 5798, Asia
+Mount Tambuyukon, 2579, Asia
+Nanda Devi, 7816, Asia
+Mont Ventoux, 1909, Europe
+Slieve Donard, 856, Europe
+Dom, 4545, Europe
+Mount Elgon, 4321, Africa
+Masaya Volcano, 635, North America
+Baintha Brakk, 7285, Asia
+Trisul, 7120, Asia
+Collarada, 2886, Europe
+Pedra do Sino, 2670, South America
+Carruthers Peak, 2145, Oceania
+Burchula, 4364, Asia
+Piton de la Petite Rivière Noire, 828, Africa
+Shiprock, 2188, North America
+Mana Peak, 7272, Asia
+Mount Baekdu, 2744, Asia
+Mount Wood, 4842, North America
+Strahlhorn, 4190, Europe
+Store Skagastølstind, 2405, Europe
+Nevado Pisco, 5752, South America
+El Plomo, 5450, South America
+Castle Mountain, 2766, North America
+Zard-Kuh, 4200, Asia
+Yamantau, 1640, Europe
+Vladimir Putin Peak, 4446, Asia
+Mount Galwey, 2377, North America
+Namcha Barwa, 7782, Asia
+Aguja Saint Exupery, 2558, South America
+Teide, 3718, Europe
+Lion Mountain(Montagne Lion), 480, Africa
+Habicht, 3277, Europe
+Machoi Peak, 5458, Asia
+Watzmann, 2713, Europe
+Gasherbrum IV(K3), 7932, Asia
+Gyala Peri, 7294, Asia
+Wheeler Peak, 4012, North America
+Kholeno, 4387, Asia
+Dôme des Pichères, 3319, Europe
+Mount Kinabalu, 4095, Asia
+Labuche Kang, 7367, Asia
+Falak Sar, 5918, Asia
+Aiguille du Géant, 4035, Europe
+Gutai Peak, 1443, Europe
+Parrotspitze(Monte Rosa), 4432, Europe
+Gasherbrum III, 7952, Asia
+Kanjut Sar, 7790, Asia
+Hohberghorn, 4219, Europe
+Cirque Mountain, 1567, North America
+Yukshin Gardan Sar, 7530, Asia
+Taramati, 1431, Asia
+Barre des Écrins, 4102, Europe
+Orjen, 1894, Europe
+Mount Caubvik, 1652, North America
+Mount Lahili, 4009, Asia
+Piz Palü, 3905, Europe
+Murree, 2291, Asia
+Pico Piedras Blancas, 4740, South America
+Pico Los Nevados, 4700, South America
+San Salvatore, 912, Europe
+Sinhagad, 1303, Asia
+Mount Api, 1750, Asia
+Shah Dhar, 7038, Asia
+Lovćen, 1749, Europe
+Cooke's Peak/Cook's Peak, 2563, North America
+Qixia Mountain, 286, Asia
+Pic dels Aspres, 2562, Europe
+Hkakabo Razi, 5881, Asia
+Zinalrothorn, 4221, Europe
+Pico Pan de Azucar, 4680, South America
+Kruopinė, 293.65, Europe
+Sirumalai, 1600, Asia
+Latok I, 7145, Asia
+Dôme de Polset, 3326, Europe
+Monte Boglia, 1516, Europe
+Nevado de Toluca, 4577, North America
+Dzhengal, 2730, Europe
+La Malinche, 4430, North America
+Kaimondake volcano, 924, Asia
+Annapurna III, 7555, Asia
+Qiajivik Mountain, 1963, North America
+Mount Pachnes (Lefka Ori), 2453, Europe
+Mount Belumut, 1010, Asia
+Mount Steele, 5073, North America
+Titlis, 3238, Europe
+Pic Uzu, 3376, Africa
+Mount Batu Brinchang, 2032, Asia
+Schneeberg, 2076, Europe
+Mount Ontake, 3067, Asia
+Piton des Neiges, 3069, Africa
+Mount Silverthrone, 2865, North America
+Mount Vesuvius, 1281, Europe
+Singhi Kangri, 7202, Asia
+Ailefroide, 3954, Europe
+Cayambe, 5790, South America
+Bogda Feng, 5445, Asia
+Lavender Peak, 2306, North America
+Monte Gariglione, 1764, Europe
+Malka Musala, 2902, Europe
+Acatenango, 3976, North America
+Mount Sir Allan MacNab, 2297, North America
+Pico El Toro, 4730, South America
+Rimpfischhorn, 4199, Europe
+Lauteraarhorn, 4042, Europe
+Tadiandamol, 1748, Asia
+Istor-o-Nal, 7403, Asia
+Mount Yong Belar, 2180, Asia
+Tilicho Peak, 7134, Asia
+Matterhorn, 4478, Europe
+Mount Tahan, 2187, Asia
+Puncak Jaya, 4884, Asia
+Mount Waddington, 4016, North America
+Baba Budangiri, 1895, Asia
+Mount Ulap, 1846, Asia
+Mount Olympus, 2917, Europe
+Tibles, 1839, Europe
+Roche à Perdrix, 2135, North America
+Pointes du Châtelard, 3479, Europe
+Pico Humboldt, 4940, South America
+Nevado Anallajsi, 5750, South America
+Batura II, 7762, Asia
+Gazey, 2761, Europe
+Sveti Jure (Saint George), 1762, Europe
+Gasherbrum V, 7147, Asia
+The Horn (Mount Buffalo), 1723, Oceania
+Alphubel, 4206, Europe
+Banderishki Chukar, 2732, Europe
+Gunnbjørn, 3694, North America
+Budacu, 1859, Europe
+Lagginhorn, 4010, Europe
+Mount Qingcheng, 1260, Asia
+Jebel akthar, 3075, Asia
+Cambirela, 1043, South America
+Piz Buin, 3312, Europe
+Hoge Blekker, 35, Europe
+Khunyang Chhish, 7852, Asia
+Weissmies, 4017, Europe
+Rugged Mountain, 1875, North America
+Antisana, 5753, South America
+Gangapurna, 7455, Asia
+Bayuvi dupki, 2820, Europe
+Drocea, 836, Europe
+Pigne d'Arolla, 3796, Europe
+Song Shan, 1512, Asia
+Cofre de Perote, 4201, North America
+Goru, 1784, Europe
+Rempart Mountain(Montagne du Rempart), 545, Africa
+Karakol Peak, 5216, Asia
+Grand Combin, 4313, Europe
+Kendrick Peak, 3178, North America
+Piz Badile, 3308, Europe
+Mahuli, 858, Asia
+Iztaccíhuatl, 5230, North America
+Kabru, 7394, Asia
+Shishapangma, 8027, Asia
+Mount Haku, 2702, Asia
+Pic Sans Nom, 3919, Europe
+Mount Karthala, 2361, Africa
+Mount Pulag, 2926, Asia
+Fründenhorn, 3369, Europe
+Ciucas Peak, 1954, Europe
+Piton du Millieu, 589, Africa
+Phan Xi Păng, 3143, Asia
+Mount St. Piran, 2649, North America
+Mount Girouard, 2985, North America
+Aiguille Rouge, 3227, Europe
+Mount Lucania, 5226, North America
+Makalu, 8485, Asia
+Mount Heng (Shanxi), 2017, Asia
+Porong Ri, 7292, Asia
+Gyachung Kang, 7952, Asia
+Mount Psiloritis, 2456, Europe
+Apsarasas Kangri, 7245, Asia
+La Grande Soufrière, 1467, North America
+El Piveto Mountain, 1969, North America
+Melungtse, 7181, Asia
+Parangu Mare, 2519, Europe
+Monte Musinè, 1150, Europe
+Mount Korbu, 2183, Asia
+Mount Ugo, 2150, Asia
+Mont de Gébroulaz, 3511, Europe
+Cerro Lípez, 5929, South America
+Mount Wellington, 1271, Oceania
+Spantik, 7027, Asia
+Askja, 1516, Europe
+Rambler Peak, 2092, North America
+Monte Conero, 572, Europe
+Mount McBride, 2083, North America
+Pico Naiguata (Avila), 2765, South America
+Batura III, 7729, Asia
+Descabezado Grande, 3953, South America
+Mount Karisimbi, 4507, Africa
+Mount Tabayoc, 2842, Asia
+Bazarduzu Dagi, 4485, Asia
+Pointe du Bouchet, 3420, Europe
+Bellecôte, 3417, Europe
+Volcán Tajumulco, 4220, North America
+Boris Yeltsin Peak, 5168, Asia
+Hintere Schwärze, 3628, Europe
+Malubiting, 7458, Asia
+Mount Muhabura, 4127, Africa
+Pumori, 7161, Asia
+Bashliyski Chukar, 2670, Europe
+Uummannaq, 1070, North America
+Mount Niblock, 2976, North America
+Maipo, 5264, South America
+Mount Trus Madi, 2642, Asia
+Pico da Bandeira, 2892, South America
+Lalla Khedidja, 2308, Africa
+Mount Benum, 2107, Asia
+Monte San Lorenzo, 3706, South America
+Gunshar, 4950, Asia
+Doi Phu Kha, 1980, Asia
+Mamostong Kangri, 7516, Asia
+Bishorn, 4153, Europe
+Saser Kangri III, 7495, Asia
+Schiahorn, 2709, Europe
+Hășmașu Mare, 1792, Europe
+Silberzacken, 7597, Asia
+Fletschhorn, 3993, Europe
+Mount Fuji, 3776, Asia
+Amarnath Peak, 5186, Asia
+Les Platons, 143, Europe
+Cerro de Coxóm, 3045, North America
+Pointe Bayeux, 4258, Europe
+Peñalara, 2430, Europe
+Mount Nuang, 1491, Asia
+Mount Stanley, 5109, Africa
+Makra Peak, 3586, Asia
+Dreiländerspitze, 3197, Europe
+Hardeol, 7151, Asia
+Yalovarnika, 2763, Europe
+Mount Siku, 1915, Asia
+Botte Donato, 1928, Europe
+Mount Edziza, 2787, North America
+Mount George V, 1883, North America
+Teri Kang, 7124, Asia
+Mount Alvand, 3580, Asia
+Les Trois Mamelles, 666, Africa
+Lanín, 3747, South America
+Pointe de Méan Martin, 3330, Europe
+Choshuenco, 2415, South America
+Roche de la Muzelle, 3465, Europe
+Gangkhar Puensum, 7570, Asia
+Skyang Kangri, 7545, Asia
+Mount Whyte, 2983, North America
+Rumiñahui, 4721, South America
+Hekla, 1491, Europe
+Colima, 4330, North America
+Blackcomb Peak, 2436, North America
+Mount Haramukh, 5300, Asia
+Muchu Chhish (Batura V), 7453, Asia
+Sulphur Mountain, 2451, North America
+Agriolefkes, 1471, Europe
+Mount Jerai, 1217, Asia
+Öræfajökull, 2110, Europe
+Luna Peak, 2470, North America
+Miranjani, 2980, Asia
+Puncak Mandala, 4760, Asia
+Piton de Fouge, 596, Africa
+Stecknadelhorn, 4241, Europe
+Mount Zulia, 2149, Africa
+Jicarita Peak, 3912, North America
+Eastern Liskamm (Lyskamm), 4533, Europe
+Mulhacén, 3479, Europe
+Jungfrau, 4158, Europe
+Mount Pico, 2351, Europe
+Sahand, 3707, Asia
+Cerro La Campana, 1828, South America
+Naina Peak (China Peak), 2619, Asia
+Snæfellsjökull, 1446, Europe
+Aiguille Blanche de Peuterey, 4112, Europe
+Parseierspitze, 3036, Europe
+Chogolisa, 7665, Asia
+Mount Toaca, 1900, Europe
+Tianzhong Mountain, 3.6, Asia
+Steling, 658, Europe
+Ajusco, 3930, North America
+Monte Binga, 2436, Africa
+Pichincha, 4784, South America
+Gistola, 4860, Asia
+Iceberg Peak, 1977, North America
+Gauri Sankar, 7134, Asia
+Commonwealth Mountain, 2225, North America
+Kebnekaise, 2106, Europe
+Aletschhorn, 4192, Europe
+Pico El Buitre, 4650, South America
+Mount Ishizuchi, 1982, Asia
+Jengish Chokusu, 7439, Asia
+Mount Batur, 1717, Asia
+Ortler, 3905, Europe
+Tongshanjiabu, 7207, Asia
+Rimo I, 7385, Asia
+Kodachadri, 1343, Asia
+Annapurna IV, 7525, Asia
+Huaynaputina, 4850, South America
+Sierra Negra, 4640, North America
+Langtang Ri, 7205, Asia
+Mount Senjō, 3033, Asia
+Mount Pinatubo, 1486, Asia
+Mount Hotaka, 3190, Asia
+Himavad Gopalaswamy Betta, 1450, Asia
+Dunantspitze(Monte Rosa), 4632, Europe
+Mount Sir James MacBrien, 2759, North America
+Monte Roraima, 2739, South America
+Sierra Blanca, 3652, North America
+Dent du Géant, 4013, Europe
+Lacaut, 1777, Europe
+Shimbiris, 2464, Africa
+Nesthorn, 3822, Europe
+Lupghar Sar, 7200, Asia
+Mount Zagora, 1030, Africa
+Nairamdal Peak, 4082, Asia
+Saser Kangri, 7672, Asia
+Annapurna II, 7937, Asia
+Delphi, 681, Europe
+Pietrosul Rodnei Peak, 2303, Europe
+Ras Dashen, 4533, Africa
+Velky Rozsutec, 1610, Europe
+Mount Mulu, 2376, Asia
+Zumsteinspitze(Monte Rosa), 4563, Europe
+Haba Xueshan, 5396, Asia
+Mount Kerinci, 3800, Asia
+Sangay, 5230, South America
+Mount Hiroyama, 3, Asia
+Mount Valin, 980, North America
+Mount Bangeta, 4121, Africa
+Mount Agepsta, 3357, Asia
+Eiger, 3967, Europe
+Tebulosmta, 4493, Asia
+Faraya Mzaar, 2444, Asia
+Wildspitze, 3774, Europe
+Mount Samsari, 3285, Asia
+Verpeilspitze, 3425, Europe
+Piz Zupò, 3995, Europe
+Fluchthorn, 3399, Europe
+Sirbal Peak, 5236, Asia
+Mont Maudit, 4465, Europe
+Saka Haphong, 1052, Asia
+El Mela, 4150, South America
+Jade Dragon Snow Mountain, 5596, Asia
+Brahmagiri, 1608, Asia
+Olan, 3564, Europe
+Le Tabor, 2389, Europe
+Levski Peak, 2166, Europe
+Mountain Blanche(Montagne Blanche), 532, Africa
+Azad Kuh, 4355, Asia
+Diran, 7257, Asia
+Muntele Cetatuia, 850, Europe
+K2, 8612, Asia
+Broad Peak, 8051, Asia
+Mount Damavand, 5610, Asia
+Pico Almanzor, 2592, Europe
+Magura Priei, 996, Europe
+Rajabasa, 1281, Asia
+Kudremukh, 1894, Asia
+Mount Kenya, 5199, Africa
+Dôme de Chasseforêt, 3586, Europe
+Lalveri, 4350, Asia
+Pic de la Selle, 2680, North America
+Shispare, 7611, Asia
+Jomolhari/Chomolhari, 7314, Asia
+Mount Wutai, 3061, Asia
+Aiguille des Glaciers, 3816, Europe
+Rarau, 1650, Europe
+Avalanche Peak, 4228, North America
+Mount Yari, 3180, Asia
+Mount Erciyes, 3916, Asia
+Mount Strickland, 4260, North America
+Cucurbata Mare, 1849, Europe
+Piton de la Fournaise, 2631, Africa
+Juozapinė, 292.7, Europe
+Truchas Peak, 3994, North America
+Gran Paradiso, 4061, Europe
+Monarch Mountain, 3555, North America
+Malika Parbat, 5190, Asia
+Pyramid Mountain, 2766, North America
+Kayser Mountain, 1094, North America
+Irechek, 2852, Europe
+Mount Mackenzie King, 3234, North America
+Sherpi Kangri, 7380, Asia
+Mount Norquay, 2522, North America
+Illiniza, 5248, South America
+Mount Meru, 4566, Africa
+Mount Stanley Baldwin, 3256, North America
+Gurja Himal, 7193, Asia
+Bojohagur Duanasir, 7329, Asia
+Aiguille du Dru, 3754, Europe
+Latsga, 4019, Asia
+Forbordsfjellet, 590, Europe
+Dent d'Hérens, 4171, Europe
+Licancabur, 5920, South America
+La Meije, 3987, Europe
+Pilatus, 2132, Europe
+Monte Civetta, 3220, Europe
+Apharwat Peak, 4390, Asia
+Havsula, 415, Europe
+Kutelo, 2908, Europe
+Tami Razi, 5101, Asia
+Kopaonik, 2017, Europe
+Baruntse, 7162, Asia
+Khazret Sultan, 4643, Asia
+Ivis Peak, 2414, South America
+Serles, 2718, Europe
+El Misti, 5822, South America
+Mont Pelve, 3261, Europe
+Mount Blakiston, 2910, North America
+Tourelle du Tamarin, 548, Africa
+Fossil Mountain, 2946, North America
+Deno, 2790, Europe
+Ngadi Chuli, 7871, Asia
+Mount Cayley, 2385, North America
+Diamond Hill, 442, Europe
+Momhil Sar, 7414, Asia
+Mount Wilhelm, 4509, Africa
+Druesberg, 2282, Europe
+Mount Fromme, 1185, North America
+Sacabaya, 4215, South America
+Monte Leone, 3552, Europe
+Breithorn(Western Summit), 4164, Europe
+Pelister Peak, 2601, Europe
+Mount Kennedy, 4250, North America
+Meesapulimala, 2640, Asia
+Ghent Kangri, 7401, Asia
+Mount Binalud, 3211, Asia
+Keele Peak, 2972, North America
+Babis Mta, 4454, Asia
+Dôme de l'Arpont, 3601, Europe
+Shota Rustaveli Peak, 4960, Asia
+Mount Celeste, 2041, North America
+Tatakooti Peak, 4725, Asia
+Mount Takao, 599, Asia
+Grouse Mountain, 1231, North America
+Mount Slaggard, 4742, North America
+Kangpenqing, 7281, Asia
+Antelao, 3264, Europe
+Monte Argentera, 3297, Europe
+Épaule du Bouchet, 3250, Europe
+Victoria Peak, 1120, North America
+Javaleon, 1494, Europe
+Fairview Mountain, 2744, North America
+Dufourspitze(Monte Rosa), 4634, Europe
+Kozi Wierch, 2291, Europe
+Gibraltar, 426, Europe
+Signalkuppe(Monte Rosa), 4554, Europe
+Mountain La Terre(Mont La Terre), 504, Africa
+Pumari Chhish, 7492, Asia
+Chacaltaya, 5421, South America
+Pieter Both (mountain), 820, Africa
+Mount Abao, 2596, Asia
+Piz Scerscen, 3971, Europe
+Kirat Chuli, 7365, Asia
+Aiguilles d'Arves, 3515, Europe
+Yutmaru Sar, 7283, Asia
+Allalinhorn, 4027, Europe
+Chutine Peak, 2903, North America
+Penteleu, 1772, Europe
+Ocolasu Mare, 1907, Europe
+Omu Peak, 2505, Europe
+Gasherbrum II(K4), 8035, Asia
+Valvelspitze, 3360, Europe
+Tirsuli, 7074, Asia
+Bentenyama, 6.1, Asia
+Pico de Orizaba, 5636, North America
+Mount Hua, 2155, Asia
+Mönch, 4107, Europe
+Mount Boucherie, 758, North America
+Aiguille de la Grande Sassière, 3747, Europe
+Pico do Cristal, 2770, South America
+Dena, 4448, Asia
+Chomo Lonzo, 7804, Asia
+Doi Ian, 1174, Asia
+Cerro de la Silla, 1820, North America
+Mount Walsh, 4507, North America
+Pico Mucuñuque, 4660, South America
+Mount Odin, 2970, North America
+Mount Munday, 3356, North America
+Doi Inthanon, 2565, Asia
+Negoiu Peak, 2535, Europe
+Lascar Volcano, 5592, South America
+Nordend(Monte Rosa), 4609, Europe
+Rysy, 2503, Europe
+Täschhorn, 4491, Europe
+Mount Benarat, 1585, Asia
+Mehrbani Peak, 5639, Asia
+Jimara, 4780, Asia
+Pauhunri, 7128, Asia
+Ismoil Somoni Peak, 7495, Asia
+Ineu Peak, 2279, Europe
+Dôme des Nants, 3570, Europe
+Moldoveanu Peak, 2544, Europe
+Grotto Mountain, 2706, North America
+Pointe du Vallonnet, 3372, Europe
+Chamlang, 7319, Asia
+Kamet, 7756, Asia
+Aiguille de Péclet, 3561, Europe
+Grand Bec, 3398, Europe
+Avala, 511, Europe
+Mount Giluwe, 4368, Africa
+Todorka, 2746, Europe
+Mount Keira, 462, Oceania
+Mount Jiuhua, 1342, Asia
+Canigou, 2784, Europe
+Changtse, 7583, Asia
+Little Alberta, 2956, North America
+Mocho, 2422, South America
+Mount Quincy Adams, 4150, North America
+Velliangiri Mountains, 1778, Asia
+Liankang Kangri, 7535, Asia
+Mount Longonot, 2776, Africa
+Uri Rotstock, 2928, Europe
+Mount Huye, 2278, Africa
+Noshaq, 7492, Asia
+Big Hatchet Peak, 2547, North America
+Mount Colonel Foster, 2135, North America
+Mount Emei, 3099, Asia
+Ludwigshöhe(Monte Rosa), 4341, Europe
+Mont Blanc de Cheilon, 3870, Europe
+Dindaw Razi, 5464, Asia
+Mount Japvo, 3014, Asia
+Kangchenjunga, 8586, Asia
+Muztagh Ata, 7509, Asia
+Dôme des Sonnailles, 3361, Europe
+Piz Roseg, 3973, Europe
+Kodaikanal, 2133, Asia
+Didi Abuli, 3301, Asia
+Mount Cameroon, 4095, Africa
+Cherni Vrah, 2290, Europe
+Pico do Arieiro, 1818, Europe
+Mount Hombori, 1155, Africa
+Calebasses Mountain(Montagne Calebasses), 632, Africa
+Mount Taylor, 856, Oceania
+Mont Blanc, 4810, Europe
+Mount Tochal, 3964, Asia
+Mount Saskatchewan, 3500, North America
+Wetterhorn, 3701, Europe
+Elkhorn Mountain, 2195, North America
+Loser, 1838, Europe
+Roc des Saints Pères, 3470, Europe
+Wildstrubel, 3243, Europe
+Pointe du Dard, 3212, Europe
+Chionistra, 1952, Asia
+Pico das Agulhas Negras, 2792, South America
+Mount Albert Edward, 3990, Africa
+Kendrick Peak, 3178, North America
+Mount Kinka (Gifu), 329, Asia
+Cotopaxi, 5897, South America
+Laram Q'awa (Charaña), 5182, South America
+Kanlaon, 2465, Asia
+Sierra Velluda, 3585, South America
+Mont Blanc de Courmayeur, 4748, Europe
+Kaymakchal, 2753, Europe
+Volcán Barú, 3475, North America
+Pic de Sanfonts, 2894, Europe
+Polezhan, 2851, Europe
+Pichu Pichu, 5664, South America
+Chongtar Kangri, 7315, Asia
+Gaiziņkalns, 312, Europe
+Api, 7132, Asia
+Piz Bernina, 4049, Europe
+Mount Norikura, 3026, Asia
+Daisen, 1729, Asia
+Mount Ararat, 5137, Asia
+Lytton Mountain, 2049, North America
+Kangphu Kang, 7204, Asia
+Maja Jezerce, 2694, Europe
+Mount Arfak, 2955, Asia
+Kula Kangri, 7554, Asia
+Weisshorn, 4506, Europe
+Biligiriranga Hills, 1800, Asia
+Mount Inglismaldie, 2964, North America
+Golden Hinde, 2198, North America
+Grünhorn, 4043, Europe
+Lenin Peak, 7134, Asia
+Piz Linard, 3410, Europe
+Kom, 2016, Europe
+Muztagh Tower, 7273, Asia
+Mount Narodnaya, 1895, Europe
+Le Pouce, 811, Africa
+Sauyr Zhotasy, 3840, Asia
+Glittertind, 2464, Europe
+Harishchandragad, 1427, Asia
+Mount Singakalsa (Timbak), 2717, Asia
+Uludoruk (Reşko / Gelyaşin), 4137, Asia
+Aukštojas, 293.84, Europe
+Mogotón, 2107, North America
+Ovcharets, 2768, Europe
+Le Morne Brabant, 555, Africa
+Furgghorn, 3451, Europe
+Vladeasa, 1836, Europe
+Semeru, 3676, Asia
+Ritacuba Blanco, 5410, South America
+Mount Korab, 2764, Europe
+Mount Aragats, 4095, Asia
+Pollux, 4092, Europe
+Mount Kirigamine, 1925, Asia
+Kezhen Peak, 7038, Asia
+Pietrosu Peak, 1791, Europe
+Cypress Mountain, 1432, North America
+Kampire Dior, 7143, Asia
+Achladokambos, 450, Europe
+Pointe Renod, 3368, Europe
+Chomolhari Kang, 7046, Asia
+Phou Khe, 2079, Asia
+Ishpatina Ridge, 690, North America
+Tavan Bogd Uul, 4374, Asia
+Sandia Crest, 3255, North America
+Castor, 4223, Europe
+Mount Galatea, 3185, North America
+Mount Tate, 2068, Oceania
+Cerro Chaltén, 3375, South America
+Mount Bartle Frere, 1622, Oceania
+Mont Pourri, 3779, Europe
+Dunagiri, 7066, Asia
+Shkhara, 5201, Asia
+El Altar, 5320, South America
+Mount Hermon, 2814, Asia
+Mount Alverstone, 4420, North America
+Cerro de la Viga, 3712, North America
+Potolaka/Putuo Shan, 284, Asia
+Nyegyi Kansang, 7047, Asia
+Corazón, 4790, South America
+Pointe de la Fournache, 3642, Europe
+Tetnuldi, 4858, Asia
+Saca Peak, 1776, Europe
+Kongur Tagh, 7649, Asia
+Naltar Peak, 4678, Asia
+Tronador, 3491, South America
+Belukha Mountain, 4506, Europe
+Batura Sar, 7795, Asia
+Cilo Dağı, 4116, Asia
+Jabal Bil Ays, 1934, Asia
+Point 5240, 5240, Asia
+Abi Gamin, 7355, Asia
+Blue Mountain, 452, North America
+Gerlachov Peak, 2655, Europe
+Mount Ophir, 1276, Asia
+Pilot Mountain, 2935, North America
+Doi Phi Pan Nam, 1745, Asia
+Gimmigela Chuli, 7350, Asia
+Nevado del Huila, 5364, South America
+MountTymfi, 2497, Europe
+Mount Tai, 1532, Asia
+Sapitwa, 3002, Africa
+Madikeri, 1525, Asia
+Pushpagiri, 1712, Asia
+Shah Alborz, 4200, Asia
+Pedra da Mina, 2798, South America
+Molamenqing, 7703, Asia
+Piz Morteratsch, 3751, Europe
+Janga, 5051, Asia
+Girnar, 1031, Asia
+Link Sar, 7041, Asia
+Presanella, 3558, Europe
+Fishers Peak, 2936, North America
+Saipal, 7031, Asia
+Mount Lofty, 727, Oceania
+Saser Kangri II, 7518, Asia
+Finsteraarhorn, 4274, Europe
+Pico de Malpaso, 1501, Europe
+Fiescherhorn, 4049, Europe
+Santa Fe Baldy, 3847, North America
+Volcán de Fuego, 3763, North America
+Mount Arakawa, 3141, Asia
+Nanga Parbat, 8126, Asia
+Schilthorn, 2970, Europe
+Udren Zom, 7140, Asia
+Mount Tabor, 575, Asia
+Mayon, 2463, Asia
+Mont Pelvoux, 3946, Europe
+Ultar, 7388, Asia
+Mount Sas dla Crusc, 2907, Europe
+Špik, 2472, Europe
+Bedori Peak, 3727, Asia
+Botev Peak, 2376, Europe
+Westmacott, 253, Oceania
+Mount Everest, 8848, Asia
+Peña Vieja, 2617, Europe
+Pointe de Claret, 3355, Europe
+Golyam Perelik, 2191, Europe
+Mount Tenpō, 4.53, Asia
+Langtang Lirung, 7227, Asia
+The Crown, 7295, Asia
+Aiguille de Polset, 3531, Europe
+Malyovitsa, 2729, Europe
+Volcán Domuyo, 4709, South America
+Mount Rinjani, 3726, Asia
+Pico Ruivo, 1861, Europe
+Pointe de Charbonnel, 3752, Europe
+Lenzspitze, 4294, Europe
+Mount Currie, 2591, North America
+Tsiteli Khati, 3026, Asia
+Mount Olympus, 1471, Oceania
+Sia Kangri, 7422, Asia
+Gasherbrum I(Hidden peak; K5), 8080, Asia
+Pin Bhaba Pass, 4930, Asia
+Baltoro Kangri, 7312, Asia
+Mount Victoria, 4072, Africa
+Mount Woodroffe, 1435, Oceania
+Mullayanagiri, 1930, Asia
+Mount Garibaldi, 2678, North America
+Haramosh Peak, 7397, Asia
+Mont Turia, 3550, Europe
+Ober Gabelhorn, 4053, Europe
+Mount Meron, 1208, Asia
+Distaghil Sar, 7885, Asia
+Phu Xai Lai Leng, 2720, Asia
+Pic del Port Vell, 2655, Europe
+Grande Casse, 3855, Europe
+Gurla Mandhata, 7694, Asia
+Mount Tavkvetili, 2583, Asia
+Aiguilles du Diable, 4114, Europe
+Mount Dimlang, 2042, Africa
+Manaslu, 8163, Asia
+Mount Donna Buang, 1250, Oceania
+Toussidé, 3265, Africa
+Tutuiatu Peak, 467, Europe
+Gros Morne, 807, North America
+Satopanth, 7075, Asia
+Puncak Trikora, 4750, Asia
+Nuptse, 7861, Asia
+Pizzo di Claro, 2727, Europe
+Pico La Concha, 4870, South America
+Mount Ramon, 1037, Asia
+Summa Ri, 7302, Asia
+Koshtan-Tau, 5150, Europe
+Mount Agung, 3031, Asia
+Mount Seymour, 1455, North America
+Vistea Mare, 2527, Europe
+Klyuchevskaya Sopka, 4750, Europe
+Dent Blanche, 4357, Europe
+Siguang Ri, 7308, Asia
+Mount Logan, 5959, North America
+Salher, 1567, Asia
+Suur Munamägi, 318, Europe
+Alam Kuh, 4850, Asia
+King Peak, 5173, North America
+Aiguille du Midi, 3842, Europe
+Grandes Jorasses, 4208, Europe
+Mol Len, 3088, Asia
+Aiguille Verte, 4122, Europe
+Carihuairazo, 5018, South America
+Ha Ling Peak, 2408, North America
+Mount Saint Elias, 5489, North America
+Serra da Estrela, 1993, Europe
+Emi Koussi, 3415, Africa
+Salasungo, 7043, Asia
+Mount Tate, 3015, Asia
+Mount Carleton, 817, North America
+Pointe de la Sana, 3436, Europe
+Mount Cory, 2802, North America
+Kangto, 7060, Asia
+Pizzo Centrale, 2999, Europe
+Mount Little Xuebaoding, 5443, Asia
+Ağ Dağ, 3306, Asia
+Pico Bonpland, 4890, South America
+Pointe des Buffettes, 3233, Europe
+Zuckerhütl, 3505, Europe
+Rakaposhi, 7788, Asia
+Morro do Couto, 2680, South America
+Monte Tamaro, 1962, Europe
+Raireshwar, 1398, Asia
+Lisenser Spitze, 3230, Europe
+Jannu, 7710, Asia
+Annapurna South, 7219, Asia
+Mount Saramati, 3826, Asia
+San José, 5856, South America
+Mount Vancouver, 4812, North America
+Cerro del Potosí, 3721, North America
+Doi Chiang Dao, 2175, Asia
+Grand Roc, 3316, Europe
+Crown Mountain, 1846, North America
+Signal de Botrange, 694, Europe
+Mount Oxford (Nunavut), 2210, North America
+Ainodake, 3189, Asia
+Pointe de l'Échelle, 3422, Europe
+Mont Blanc du Tacul, 4248, Europe
+Mount Nirvana, 2773, North America
+Mount Adishi, 4290, Asia
+Dôme de neige des Écrins, 4015, Europe
+Kings Peak, 2065, North America
+Muntele Mare, 1826, Europe
+Mount Fisht, 2867, Europe
+Khartaphu, 7213, Asia
+Kolahoi Peak, 5425, Asia
+Škrlatica, 2740, Europe
+Giumalau, 1856, Europe
+Detunata, 1258, Europe
+Pointe de Thorens, 3266, Europe
+Mount Heng (Hunan), 1300, Asia
+Grand Roc Noir, 3582, Europe
+La Râteau, 3809, Europe
+Doi Mae Tho, 2031, Asia
+Mount Santubong, 810, Asia
+Diklosmta, 4285, Asia
+Jongsong Peak, 7462, Asia
+Weißkugel, 3739, Europe
+Grande Motte, 3653, Europe
+Chaukhamba, 7138, Asia
+Pico 31 de Março, 2973, South America
+Mount Washington (British Columbia), 1590, North America
+Sinjal, 1831, Europe
+Mount Xuebaoding, 5588, Asia
+Palasip Qaqqaa(Præstefjeldet), 544, North America
+Karjiang, 7221, Asia
+Ushba, 4710, Asia
+Doddabetta, 2637, Asia
+Mount Meager, 2645, North America
+Saraghrar, 7340, Asia
+Mount John Laurie, 2240, North America
+Kamenitsa, 2822, Europe
+Alpamayo, 5947, South America
+Lunpo Gangri, 7095, Asia
+Mount Pomiu, 5413, Asia
+Mount Kita, 3193, Asia
+Pantokrator, 906, Europe
+Vihren, 2914, Europe
+Dôme de la Sache, 3601, Europe
+Mount Vineuo, 2536, Africa
+Mount Baldy, 2192, North America
+Corps de Garde, 720, Africa
+Mount Popa, 1518, Asia
+Copahue, 2997, South America
+Vaganski vrh, 1757, Europe
+Agastya Mala, 1868, Asia
+Mount Shani, 4451, Asia
+Pico Bolívar, 4981, South America
+Bularung Sar, 7134, Asia
+Cerro Fábrega, 3335, North America

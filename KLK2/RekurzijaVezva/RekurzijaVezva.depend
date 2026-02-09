@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1768677622 source:c:\users\user\desktop\vezbanjec\klk2\rekurzijavezva\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

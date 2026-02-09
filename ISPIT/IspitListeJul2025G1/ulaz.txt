@@ -1,0 +1,145 @@
+Grad Beograd,1681405
+Sombor,70818
+Apatin,23155
+Kula,35592
+Odžaci,24926
+Pančevo,115454
+Alibunar,17139
+Bela Crkva,14451
+Vršac,45462
+Kovačica,21178
+Kovin,28141
+Opovo,9462
+Plandište,8957
+Novi Sad,368967
+Bač,11431
+Bačka Palanka,48265
+Bački Petrovac,11512
+Beočin,13875
+Bečej,30681
+Vrbas,36601
+Žabalj,23853
+Srbobran,14357
+Sremski Karlovci,7872
+Temerin,25780
+Titel,13984
+Kikinda,49326
+Ada,13293
+Kanjiža,20141
+Novi Kneževac,8627
+Senta,17953
+Čoka,8556
+Subotica,123952
+Bačka Topola,26228
+Mali Iđoš,9983
+Zrenjanin,105722
+Žitište,13412
+Nova Crnja,8147
+Novi Bečej,19886
+Sečanj,10544
+Sremska Mitrovica,72580
+Inđija,43443
+Irig,9290
+Pećinci,18401
+Ruma,48621
+Stara Pazova,62318
+Šid,27894
+Grad Užice,69997
+Arilje,17063
+Bajina Bašta,23533
+Kosjerić,10175
+Nova Varoš,13507
+Požega,25988
+Priboj,23514
+Prijepolje,32214
+Sjenica,24083
+Čajetina,14585
+Valjevo,82169
+Lajkovac,13825
+Ljig,10711
+Mionica,12061
+Osečina,9951
+Ub,25780
+Šabac,105432
+Bogatić,24522
+Vladimirci,14427
+Koceljeva,11148
+Krupanj,14399
+Loznica,72062
+Ljubovija,12168
+Mali Zvornik,11219
+Čačak,105612
+Gornji Milanovac,38985
+Ivanjica,27751
+Lučani,16933
+Jagodina,64644
+Despotovac,18278
+Paraćin,45543
+Rekovac,8116
+Svilajnac,20141
+Ćuprija,25325
+Kruševac,113582
+Aleksandrovac,22069
+Brus,13594
+Varvarin,14217
+Trstenik,35875
+Ćićevac,7860
+Kraljevo,110196
+Vrnjačka Banja,25065
+Novi Pazar,106720
+Raška,21498
+Tutin,33053
+Kragujevac,171186
+Aranđelovac,41297
+Batočina,10162
+Knić,11729
+Lapovo,6582
+Rača,9638
+Topola,19134
+Bor,40845
+Kladovo,17435
+Majdanpek,14559
+Negotin,28261
+Grad Požarevac,68648
+Veliko Gradište,15455
+Golubac,6599
+Žabari,9261
+Žagubica,9712
+Kučevo,11806
+Malo Crniće,8986
+Petrovac na Mlavi,25900
+Zaječar,47991
+Boljevac,10184
+Knjaževac,25341
+Sokobanja,13199
+Leskovac ,123950
+Bojnik,9315
+Vlasotince,25695
+Lebane,18119
+Medveđa,6360
+Crna Trava,1063
+Grad Niš,249501
+Aleksinac,43098
+Gadžin Han,5850
+Doljevac,15837
+Merošina,11873
+Ražanj,7010
+Svrljig,10781
+Pirot,49601
+Babušnica,9109
+Bela Palanka,9947
+Dimitrovgrad,8043
+Smederevo,97930
+Velika Plana,35451
+Smederevska Palanka,42192
+Grad Vranje,74381
+Bosilegrad,6065
+Bujanovac,41068
+Vladičin Han,17532
+Preševo,33449
+Surdulica,16991
+Trgovište,4316
+Prokuplje,38054
+Blace,9682
+Žitorađa,13782
+Kuršumlija,15823

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1764940340 source:c:\users\user\desktop\vezbanjec\klk2\klk-2019-g1-string\main.c
+	<stdio.h>
+	<stdlib.h>
+	<String.h>
+

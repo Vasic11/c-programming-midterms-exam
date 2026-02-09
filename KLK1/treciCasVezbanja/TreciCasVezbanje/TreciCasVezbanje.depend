@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1761319995 source:c:\users\user\desktop\vezbanjec\trecicasvezbanja\trecicasvezbanje\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

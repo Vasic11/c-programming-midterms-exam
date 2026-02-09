@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1769718297 source:c:\users\user\desktop\vezbanjec\ispit\ispitlistejul2025g1\main.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+

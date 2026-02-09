@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1769630901 source:c:\users\user\desktop\vezbanjec\ispit\listaprobe2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+
